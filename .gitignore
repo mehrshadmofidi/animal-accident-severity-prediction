@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Local datasets
+data/*
+!data/README.md
+*.xlsx
+*.xls
+*.zip
+
+# Trained models
+*.pkl
+*.joblib
+
+# Generated outputs
+animal_accident_bigdata_ml_outputs/
+animal_accident_analysis_output/
+accident_analysis_output/
+
+# Local configuration
+.env
+.vscode/
+.idea/
