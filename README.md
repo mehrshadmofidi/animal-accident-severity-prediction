@@ -49,6 +49,52 @@ Matplotlib, Seaborn and Jupyter Notebook.
 - Gaussian Naive Bayes
 - XGBoost
 
+## Exploratory Data Analysis
+
+The following visualizations were generated during the
+original academic data exploration.
+
+### Annual Accident Distribution
+
+![Annual accidents](results/figures/01_accidents_by_year.png)
+
+### Hourly Distribution
+
+![Hourly distribution](results/figures/03_hour_distribution.png)
+
+### Animal Species Distribution
+
+![Animal species](results/figures/04_top_animals.png)
+
+### Temporal Patterns
+
+![Temporal patterns](results/figures/08_heatmap_year_month.png)
+
+## Getting Started
+
+Install the required Python dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Launch Jupyter Notebook:
+
+```bash
+jupyter notebook
+```
+
+Open the main notebook in the `notebooks/` directory.
+
+## Data Sources
+
+The original datasets were obtained from the Spanish
+Directorate-General for Traffic (DGT).
+
+Data files are not included in this repository.
+Refer to Section 1 of the original project notebook
+for dataset sources, filenames and local preparation.
+
 ## Limitations and Future Work
 
 The original academic implementation has preliminary results.
